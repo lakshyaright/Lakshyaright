@@ -1,15 +1,3 @@
-<h1 align="center">Lakshya Right / Tech Rescue</h1>
-
-<p align="center">
-  your-logo-url
-</p>
-
----
-
-## 🌐 Website:
-https://Github.com/lakshyaright
-
----
 # 👋 Hi, I'm Sonu Yadav
 
 ## Senior DevOps Engineer | Azure Cloud | Terraform | CI/CD | DevSecOps | Automation
