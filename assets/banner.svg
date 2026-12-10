@@ -105,7 +105,7 @@
     <g class="float-hex">
       <rect x="24" y="64" width="76" height="60" rx="10" fill="#0F1F3D" stroke="#818CF8" stroke-width="1.3" />
       <text x="62" y="90" fill="#C4B5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">TERRAFORM</text>
-      <text x="62" y="109" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">25+ Modules</text>
+      <text x="62" y="109" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">35+ Modules</text>
     </g>
 
     <!-- Node 2: Azure CI/CD -->
@@ -188,7 +188,7 @@
 
     <!-- Bottom Signature Metadata -->
     <text x="2" y="278" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">
-      GURGAON, IN  |  50+ PUBLIC REPOS  |  25+ AZURE TERRAFORM MODULES  |  FINOPS &amp; SRE
+      GURGAON, IN  |  50+ PUBLIC REPOS  |  35+ AZURE TERRAFORM MODULES  |  FINOPS &amp; SRE
     </text>
   </g>
 </svg>
