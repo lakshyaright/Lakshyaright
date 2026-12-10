@@ -31,7 +31,7 @@
     <rect width="286" height="150" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
     <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#22C55E" />
     <text x="22" y="34" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AZURE IAC ECOSYSTEM</text>
-    <text x="22" y="84" fill="#4ADE80" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">25+ Modules</text>
+    <text x="22" y="84" fill="#4ADE80" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">35+ Modules</text>
     <text x="22" y="112" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.5">Production Terraform modules</text>
     <text x="22" y="130" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12">for Landing Zones, AKS &amp; Security</text>
   </g>
