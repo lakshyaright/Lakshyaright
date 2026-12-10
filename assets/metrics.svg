@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1628" />
+      <stop offset="100%" stop-color="#080F1E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Uptime -->
+  <g transform="translate(0, 4)">
+    <rect width="286" height="150" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#38BDF8" />
+    <text x="22" y="34" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PRODUCTION AVAILABILITY</text>
+    <text x="22" y="84" fill="#38BDF8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">99.99%</text>
+    <text x="22" y="112" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.5">Multi-region AKS clusters &amp;</text>
+    <text x="22" y="130" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12">automated failover routing</text>
+  </g>
+
+  <!-- Card 2: Deployment Speed -->
+  <g transform="translate(304, 4)">
+    <rect width="286" height="150" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#818CF8" />
+    <text x="22" y="34" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">CI/CD RELEASE CYCLE</text>
+    <text x="22" y="84" fill="#C4B5FD" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">&lt; 12 min</text>
+    <text x="22" y="112" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.5">Slashed from 2.5 hrs via Azure</text>
+    <text x="22" y="130" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12">Pipelines &amp; zero-downtime GitOps</text>
+  </g>
+
+  <!-- Card 3: Reusable IaC Modules -->
+  <g transform="translate(608, 4)">
+    <rect width="286" height="150" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#22C55E" />
+    <text x="22" y="34" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AZURE IAC ECOSYSTEM</text>
+    <text x="22" y="84" fill="#4ADE80" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">25+ Modules</text>
+    <text x="22" y="112" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.5">Production Terraform modules</text>
+    <text x="22" y="130" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12">for Landing Zones, AKS &amp; Security</text>
+  </g>
+
+  <!-- Card 4: FinOps Savings -->
+  <g transform="translate(912, 4)">
+    <rect width="288" height="150" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="0" width="288" height="3" rx="1.5" fill="#F59E0B" />
+    <text x="22" y="34" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AZURE FINOPS IMPACT</text>
+    <text x="22" y="84" fill="#FCD34D" font-family="'Segoe UI', -apple-system, sans-serif" font-size="40" font-weight="800">35%+ Saved</text>
+    <text x="22" y="112" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="12.5">Cloud cost optimization via Spot</text>
+    <text x="22" y="130" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="12">pools, autoscaling &amp; right-sizing</text>
+  </g>
+</svg>
