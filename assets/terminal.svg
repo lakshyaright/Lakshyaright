@@ -43,7 +43,7 @@
       <tspan fill="#7DD3FC">"core_focus"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#C4B5FD">"AKS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"Terraform"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"Azure Pipelines"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"ArgoCD"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"DevSecOps"</tspan><tspan fill="#64748B">],</tspan>
     </text>
     <text x="20" y="114">
-      <tspan fill="#7DD3FC">"iac_registry"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"25+ Reusable Production Terraform Azure Modules"</tspan><tspan fill="#64748B">,</tspan>
+      <tspan fill="#7DD3FC">"iac_registry"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"35+ Reusable Production Terraform Azure Modules"</tspan><tspan fill="#64748B">,</tspan>
     </text>
     <text x="20" y="136">
       <tspan fill="#7DD3FC">"location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"Gurgaon, India"</tspan>
@@ -70,7 +70,7 @@
       <tspan fill="#38BDF8" font-weight="700"> ~/iac</tspan>
       <tspan fill="#E2E8F0"> terraform validate &amp;&amp; trivy fs .</tspan>
     </text>
-    <text x="0" y="132" fill="#4ADE80">✓ Success! Configuration is valid across 25+ modules.</text>
+    <text x="0" y="132" fill="#4ADE80">✓ Success! Configuration is valid across 35+ modules.</text>
     <text x="0" y="154" fill="#38BDF8">✓ Trivy Scan: 0 Critical, 0 High vulnerabilities.</text>
 
     <text x="0" y="180">
