@@ -45,7 +45,7 @@
 
     <rect x="16" y="106" width="216" height="48" rx="8" fill="#181533" stroke="#7C3AED" stroke-opacity="0.6" />
     <text x="28" y="127" fill="#DDD6FE" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Terraform + Bicep IaC</text>
-    <text x="28" y="144" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">25+ Modules • Remote State</text>
+    <text x="28" y="144" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">35+ Modules • Remote State</text>
 
     <rect x="16" y="168" width="216" height="48" rx="8" fill="#0E2235" stroke="#0EA5E9" stroke-opacity="0.5" />
     <text x="28" y="189" fill="#BAE6FD" font-family="'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Azure Landing Zone</text>
