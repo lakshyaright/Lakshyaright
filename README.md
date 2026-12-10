@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/banner.svg?v=3" alt="Sonu Yadav - Senior Azure DevOps & Cloud Platform Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/banner.svg?v=4" alt="Sonu Yadav - Senior Azure DevOps & Cloud Platform Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <br />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/terminal.svg?v=3" alt="Senior Azure DevOps Terminal Profile" width="100%" />
+  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/terminal.svg?v=4" alt="Senior Azure DevOps Terminal Profile" width="100%" />
 </p>
 
 ---
@@ -21,7 +21,7 @@
 ## 📊 4-Year Production Impact at a Glance
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/metrics.svg?v=3" alt="4-Year Azure DevOps Production Metrics" width="100%" />
+  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/metrics.svg?v=4" alt="4-Year Azure DevOps Production Metrics" width="100%" />
 </p>
 
 > **Core Engineering Philosophy:** Every piece of cloud infrastructure should be **version-controlled**, **security-scanned before merge**, **observable in real time**, and **reproducible from scratch in minutes**. Over the past **4+ years**, I have built enterprise Azure Landing Zones, modular Terraform libraries, automated CI/CD platforms, and production AKS environments engineered for high availability and cost efficiency.
@@ -31,7 +31,7 @@
 ## 🏗️ Enterprise Azure CI/CD & AKS GitOps Architecture
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/architecture.svg?v=3" alt="Enterprise Azure CI/CD & AKS GitOps Architecture" width="100%" />
+  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/architecture.svg?v=4" alt="Enterprise Azure CI/CD & AKS GitOps Architecture" width="100%" />
 </p>
 
 <details>
@@ -52,7 +52,7 @@ flowchart LR
         G --> H[(Azure Container Registry)]
     end
     subgraph CD [IaC &amp; GitOps Delivery]
-        I[25+ Terraform Modules] -->|Provisions Hub-Spoke &amp; AKS| J[(Microsoft Azure)]
+        I[35+ Terraform Modules] -->|Provisions Hub-Spoke &amp; AKS| J[(Microsoft Azure)]
         H --> K[ArgoCD / Helm 3]
         K -->|Canary &amp; Blue-Green| L[AKS Production Clusters]
     end
@@ -73,7 +73,7 @@ flowchart LR
 
 ## 📦 Featured Azure Terraform Module Ecosystem (Live Repositories)
 
-A curated production catalog of **25+ reusable Terraform modules** built across networking, compute, security, data, and observability pillars of an Enterprise Azure Landing Zone:
+A curated production catalog of **35+ reusable Terraform modules** built across networking, compute, security, data, and observability pillars of an Enterprise Azure Landing Zone:
 
 <table>
   <thead>
@@ -204,7 +204,7 @@ A curated production catalog of **25+ reusable Terraform modules** built across 
       <h4>1. Enterprise Azure Landing Zone &amp; Zero-Trust Network</h4>
       <ul>
         <li>Architected multi-subscription Hub-Spoke topologies with <b>Azure Firewall, VPN Gateway, Bastion, Private Endpoints &amp; Private DNS Zones</b>.</li>
-        <li>Standardized 25+ reusable <b>Terraform modules</b> with remote state locking, Azure Policy guardrails, and RBAC least-privilege enforcement.</li>
+        <li>Standardized 35+ reusable <b>Terraform modules</b> with remote state locking, Azure Policy guardrails, and RBAC least-privilege enforcement.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -235,17 +235,12 @@ A curated production catalog of **25+ reusable Terraform modules** built across 
 
 ---
 
-## 📈 GitHub Activity & Contribution Analytics
+## 📈 GitHub Activity & IaC Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lakshyaright&show_icons=true&theme=tokyonight&bg_color=080F1E&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&border_color=1E3A5F&count_private=true&include_all_commits=true" alt="Sonu Yadav GitHub Stats" height="178" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshyaright&theme=tokyonight&background=080F1E&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&border=1E3A5F" alt="Sonu Yadav GitHub Streak" height="178" />
+  <img src="https://raw.githubusercontent.com/lakshyaright/Lakshyaright/main/assets/github-stats.svg?v=4" alt="Sonu Yadav GitHub & IaC Footprint" height="190" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshyaright&theme=tokyonight&background=080F1E&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&border=1E3A5F" alt="Sonu Yadav GitHub Streak" height="190" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyaright&bg_color=080F1E&color=CBD5E1&line=38BDF8&point=7DD3FC&area=true&area_color=0284C7&border_color=1E3A5F&custom_title=Contribution%20Velocity%20%E2%80%94%20lakshyaright" alt="Contribution Activity Graph" width="96%" />
-</p>
-
 ---
 
 ## 📬 Let's Connect
