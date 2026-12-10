@@ -1,119 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050b17" />
-      <stop offset="50%" stop-color="#0a162e" />
-      <stop offset="100%" stop-color="#061224" />
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="50%" stop-color="#081429" />
+      <stop offset="100%" stop-color="#040d1d" />
     </linearGradient>
-    <linearGradient id="azure-glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0078D4" />
-      <stop offset="50%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#0284C7" />
+    <linearGradient id="azureLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0078D4" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="badge-glow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0369A1" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.1" />
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#7DD3FC" />
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.4" />
-      <circle cx="40" cy="40" r="1.5" fill="#38bdf8" fill-opacity="0.3" />
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C2A4D" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#081A33" stop-opacity="0.9" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E3A5F" fill-opacity="0.55" />
     </pattern>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="8" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
   </defs>
 
-  <!-- Background Base -->
-  <rect width="1200" height="380" fill="url(#bg-grad)" rx="16" />
-  <rect width="1200" height="380" fill="url(#grid)" rx="16" />
+  <style>
+    .flow-fast {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 1.6s linear infinite;
+    }
+    .flow-slow {
+      stroke-dasharray: 6 8;
+      animation: dashFlow 2.8s linear infinite;
+    }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    .pulse-delay {
+      animation: pulse 2.2s ease-in-out 1.1s infinite;
+    }
+    .float-hex {
+      animation: floatY 5s ease-in-out infinite;
+    }
+    .float-hex-2 {
+      animation: floatY 6s ease-in-out 1.5s infinite;
+    }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+  </style>
 
-  <!-- Outer Hairline Border -->
-  <rect x="1.5" y="1.5" width="1197" height="377" rx="15" fill="none" stroke="#1e3a5f" stroke-width="1.5" stroke-opacity="0.8" />
+  <!-- Base Canvas -->
+  <rect width="1200" height="360" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="360" rx="16" fill="url(#dotGrid)" />
 
-  <!-- Ambient Light Orbs -->
-  <circle cx="1080" cy="80" r="180" fill="#0284c7" fill-opacity="0.12" filter="url(#glow)" />
-  <circle cx="120" cy="320" r="140" fill="#0078d4" fill-opacity="0.08" filter="url(#glow)" />
+  <!-- Ambient Glows -->
+  <circle cx="960" cy="140" r="240" fill="url(#orb1)" />
+  <circle cx="190" cy="310" r="190" fill="url(#orb2)" />
 
-  <!-- Azure Cloud Architecture Decorative Nodes / Pipelines -->
-  <g opacity="0.65">
-    <path d="M 680 90 L 820 90 L 890 150 L 1120 150" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4" />
-    <circle cx="680" cy="90" r="4" fill="#38bdf8" />
-    <circle cx="820" cy="90" r="4" fill="#38bdf8" />
-    <circle cx="890" cy="150" r="5" fill="#0078d4" />
-    <circle cx="1120" cy="150" r="5" fill="#38bdf8" />
+  <!-- Top & Bottom Accent Hairlines -->
+  <rect x="0" y="0" width="1200" height="2.5" fill="url(#azureLine)" />
+  <rect x="1" y="1" width="1198" height="358" rx="15" fill="none" stroke="#1E3A5F" stroke-width="1.2" stroke-opacity="0.85" />
 
-    <path d="M 740 250 L 870 250 L 930 200 L 1130 200" fill="none" stroke="#0369a1" stroke-width="1.5" />
-    <circle cx="740" cy="250" r="4" fill="#38bdf8" />
-    <circle cx="870" cy="250" r="4" fill="#38bdf8" />
-    <circle cx="930" cy="200" r="4" fill="#38bdf8" />
-    <circle cx="1130" cy="200" r="4" fill="#38bdf8" />
+  <!-- RIGHT SIDE: Animated Azure Cloud Topology Visual -->
+  <g transform="translate(710, 38)">
+    <!-- Outer Architecture Frame -->
+    <rect x="0" y="0" width="440" height="284" rx="14" fill="#061022" fill-opacity="0.72" stroke="#1E3A5F" stroke-width="1" />
+    <!-- Top Mini Bar -->
+    <rect x="0" y="0" width="440" height="32" rx="14" fill="#0B1B34" fill-opacity="0.9" />
+    <rect x="0" y="18" width="440" height="14" fill="#0B1B34" fill-opacity="0.9" />
+    <line x1="0" y1="32" x2="440" y2="32" stroke="#1E3A5F" stroke-width="1" />
+    <circle cx="18" cy="16" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="34" cy="16" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+    <circle cx="50" cy="16" r="4.5" fill="#10B981" fill-opacity="0.85" />
+    <text x="68" y="20" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">azure-prod-platform // topology</text>
+    <circle cx="416" cy="16" r="4" fill="#22C55E" class="pulse-dot" />
 
-    <!-- Hex Cluster (AKS / Cloud Symbolism) -->
-    <polygon points="1040,110 1070,95 1100,110 1100,140 1070,155 1040,140" fill="#0c2340" stroke="#38bdf8" stroke-width="1.5" />
-    <text x="1070" y="130" fill="#38bdf8" font-family="'Courier New', monospace" font-size="11" font-weight="700" text-anchor="middle">AKS</text>
+    <!-- Animated Pipeline Connections -->
+    <path d="M 88 94 L 182 94" fill="none" stroke="#38BDF8" stroke-width="2" class="flow-fast" />
+    <path d="M 262 94 L 352 94" fill="none" stroke="#38BDF8" stroke-width="2" class="flow-fast" />
+    <path d="M 222 126 L 222 174" fill="none" stroke="#818CF8" stroke-width="2" class="flow-slow" />
+    <path d="M 88 210 L 182 210" fill="none" stroke="#22C55E" stroke-width="2" class="flow-slow" />
+    <path d="M 262 210 L 352 210" fill="none" stroke="#F59E0B" stroke-width="2" class="flow-fast" />
 
-    <polygon points="980,210 1010,195 1040,210 1040,240 1010,255 980,240" fill="#0c2340" stroke="#0078d4" stroke-width="1.5" />
-    <text x="1010" y="230" fill="#7dd3fc" font-family="'Courier New', monospace" font-size="10" font-weight="700" text-anchor="middle">IaC</text>
+    <!-- Node 1: Terraform IaC -->
+    <g class="float-hex">
+      <rect x="24" y="64" width="76" height="60" rx="10" fill="#0F1F3D" stroke="#818CF8" stroke-width="1.3" />
+      <text x="62" y="90" fill="#C4B5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">TERRAFORM</text>
+      <text x="62" y="109" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">25+ Modules</text>
+    </g>
+
+    <!-- Node 2: Azure CI/CD -->
+    <g>
+      <rect x="176" y="64" width="92" height="60" rx="10" fill="#0B2748" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="222" y="90" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">CI / CD</text>
+      <text x="222" y="109" fill="#BAE6FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">AzDO + Actions</text>
+    </g>
+
+    <!-- Node 3: AKS Prod -->
+    <g class="float-hex-2">
+      <rect x="344" y="64" width="76" height="60" rx="10" fill="#0B2942" stroke="#0EA5E9" stroke-width="1.5" />
+      <text x="382" y="90" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" text-anchor="middle">AKS PROD</text>
+      <text x="382" y="109" fill="#4ADE80" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">99.99% SLA</text>
+    </g>
+
+    <!-- Node 4: DevSecOps -->
+    <g>
+      <rect x="24" y="180" width="76" height="60" rx="10" fill="#0D2622" stroke="#22C55E" stroke-width="1.3" />
+      <text x="62" y="206" fill="#4ADE80" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">DEVSECOPS</text>
+      <text x="62" y="225" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">Trivy + KV</text>
+    </g>
+
+    <!-- Node 5: GitOps ArgoCD -->
+    <g>
+      <rect x="176" y="180" width="92" height="60" rx="10" fill="#1F1A2E" stroke="#F97316" stroke-width="1.3" />
+      <text x="222" y="206" fill="#FDBA74" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">GITOPS</text>
+      <text x="222" y="225" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">ArgoCD + Helm</text>
+    </g>
+
+    <!-- Node 6: Observability -->
+    <g>
+      <rect x="344" y="180" width="76" height="60" rx="10" fill="#231D15" stroke="#F59E0B" stroke-width="1.3" />
+      <text x="382" y="206" fill="#FCD34D" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">OBSERVE</text>
+      <text x="382" y="225" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" text-anchor="middle">Grafana + KQL</text>
+    </g>
+
+    <!-- Footer Telemetry Line inside Card -->
+    <line x1="20" y1="258" x2="420" y2="258" stroke="#1E293B" stroke-width="1" />
+    <text x="24" y="274" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">REGION: CENTRAL-INDIA / EAST-US</text>
+    <text x="416" y="274" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" text-anchor="end">ZERO-TRUST READY</text>
   </g>
 
-  <!-- Left Content Area -->
-  <g transform="translate(60, 50)">
-    <!-- Top Experience Badge -->
-    <rect x="0" y="0" width="310" height="34" rx="17" fill="url(#badge-glow)" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
-    <circle cx="18" cy="17" r="5" fill="#38bdf8" />
-    <text x="32" y="22" fill="#e0f2fe" font-family="'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1.2">
-      AZURE CLOUD &amp; DEVOPS • 4+ YEARS EXP
-    </text>
+  <!-- LEFT SIDE: Executive Brand & Identity -->
+  <g transform="translate(54, 46)">
+    <!-- Experience Status Pill -->
+    <rect x="0" y="0" width="332" height="32" rx="16" fill="url(#pillBg)" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.55" />
+    <circle cx="17" cy="16" r="4.5" fill="#22C55E" class="pulse-dot" />
+    <text x="31" y="20.5" fill="#E0F2FE" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1">AZURE DEVOPS ARCHITECT • 4+ YEARS</text>
 
-    <!-- Main Title (Name) -->
-    <text x="0" y="105" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
-      Sonu Yadav
-    </text>
-    <text x="4" y="138" fill="url(#azure-glow)" font-family="'Courier New', monospace" font-size="18" font-weight="600" letter-spacing="0.5">
-      @lakshyaright
-    </text>
+    <!-- Main Name -->
+    <text x="0" y="96" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">Sonu Yadav</text>
 
-    <!-- Role / Description -->
-    <text x="0" y="180" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500">
-      Senior Azure DevOps &amp; Cloud Platform Engineer
-    </text>
+    <!-- Handle + Company + Location -->
+    <text x="2" y="130" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="16" font-weight="600">@lakshyaright</text>
+    <text x="148" y="130" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="16">•</text>
+    <text x="166" y="130" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5" font-weight="500">Senior Azure DevOps Engineer</text>
 
-    <!-- Core Tech Stack Indicators -->
-    <g transform="translate(0, 215)">
-      <g transform="translate(0, 0)">
-        <rect width="130" height="32" rx="6" fill="#0f1f38" stroke="#1e3a5f" stroke-width="1" />
-        <text x="65" y="21" fill="#38bdf8" font-family="'Courier New', monospace" font-size="12" font-weight="600" text-anchor="middle">Azure DevOps</text>
-      </g>
-      <g transform="translate(140, 0)">
-        <rect width="125" height="32" rx="6" fill="#0f1f38" stroke="#1e3a5f" stroke-width="1" />
-        <text x="62" y="21" fill="#38bdf8" font-family="'Courier New', monospace" font-size="12" font-weight="600" text-anchor="middle">Kubernetes AKS</text>
-      </g>
-      <g transform="translate(275, 0)">
-        <rect width="105" height="32" rx="6" fill="#0f1f38" stroke="#1e3a5f" stroke-width="1" />
-        <text x="52" y="21" fill="#c084fc" font-family="'Courier New', monospace" font-size="12" font-weight="600" text-anchor="middle">Terraform</text>
-      </g>
-      <g transform="translate(390, 0)">
-        <rect width="125" height="32" rx="6" fill="#0f1f38" stroke="#1e3a5f" stroke-width="1" />
-        <text x="62" y="21" fill="#fb923c" font-family="'Courier New', monospace" font-size="12" font-weight="600" text-anchor="middle">GitOps / ArgoCD</text>
-      </g>
-      <g transform="translate(525, 0)">
-        <rect width="110" height="32" rx="6" fill="#0f1f38" stroke="#1e3a5f" stroke-width="1" />
-        <text x="55" y="21" fill="#4ade80" font-family="'Courier New', monospace" font-size="12" font-weight="600" text-anchor="middle">DevSecOps</text>
-      </g>
+    <!-- Value Proposition Line -->
+    <text x="2" y="168" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5">Architecting enterprise Azure Landing Zones, modular Terraform IaC,</text>
+    <text x="2" y="191" fill="#94A3B8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5">zero-downtime AKS platforms &amp; automated DevSecOps pipelines.</text>
+
+    <!-- Core Pillars Strip -->
+    <g transform="translate(0, 218)">
+      <rect x="0" y="0" width="114" height="30" rx="6" fill="#0B1C36" stroke="#1E3A5F" stroke-width="1" />
+      <text x="57" y="19.5" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">Azure Cloud</text>
+
+      <rect x="124" y="0" width="114" height="30" rx="6" fill="#0B1C36" stroke="#1E3A5F" stroke-width="1" />
+      <text x="181" y="19.5" fill="#C4B5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">Terraform IaC</text>
+
+      <rect x="248" y="0" width="118" height="30" rx="6" fill="#0B1C36" stroke="#1E3A5F" stroke-width="1" />
+      <text x="307" y="19.5" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">Kubernetes AKS</text>
+
+      <rect x="376" y="0" width="112" height="30" rx="6" fill="#0B1C36" stroke="#1E3A5F" stroke-width="1" />
+      <text x="432" y="19.5" fill="#FDBA74" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">CI/CD GitOps</text>
+
+      <rect x="498" y="0" width="102" height="30" rx="6" fill="#0B1C36" stroke="#1E3A5F" stroke-width="1" />
+      <text x="549" y="19.5" fill="#4ADE80" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">DevSecOps</text>
     </g>
 
-    <!-- Bottom Metrics Summary Line -->
-    <g transform="translate(0, 275)">
-      <text x="0" y="0" fill="#64748b" font-family="'Courier New', monospace" font-size="13">
-        <tspan fill="#38bdf8" font-weight="700">99.99%</tspan> Production SLA  •  
-        <tspan fill="#38bdf8" font-weight="700">&lt;12m</tspan> Release Cycle  •  
-        <tspan fill="#38bdf8" font-weight="700">1,500+</tspan> CI/CD Runs  •  
-        <tspan fill="#4ade80" font-weight="700">35%+</tspan> FinOps Savings
-      </text>
-    </g>
+    <!-- Bottom Signature Metadata -->
+    <text x="2" y="278" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">
+      GURGAON, IN  |  50+ PUBLIC REPOS  |  25+ AZURE TERRAFORM MODULES  |  FINOPS &amp; SRE
+    </text>
   </g>
 </svg>
