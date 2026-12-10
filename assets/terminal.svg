@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="1200" height="265">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+  </defs>
+  <style>
+    .blink {
+      animation: cursorBlink 1.1s step-end infinite;
+    }
+    @keyframes cursorBlink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Window Frame -->
+  <rect width="1200" height="265" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5" />
+  <!-- Titlebar -->
+  <path d="M 14 0 L 1186 0 Q 1200 0 1200 14 L 1200 38 L 0 38 L 0 14 Q 0 0 14 0 Z" fill="#111C32" />
+  <line x1="0" y1="38" x2="1200" y2="38" stroke="#1E293B" stroke-width="1" />
+  <circle cx="22" cy="19" r="5.5" fill="#EF4444" />
+  <circle cx="42" cy="19" r="5.5" fill="#F59E0B" />
+  <circle cx="62" cy="19" r="5.5" fill="#22C55E" />
+  <text x="600" y="23" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="middle">sonu@azure-devops-workstation: ~/enterprise-azure-platform (zsh)</text>
+
+  <!-- Left Pane: Engineer Identity CLI -->
+  <g transform="translate(28, 68)" font-family="'SFMono-Regular', Consolas, monospace" font-size="13.5">
+    <text x="0" y="0">
+      <tspan fill="#22C55E" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="700"> ~/azure</tspan>
+      <tspan fill="#E2E8F0"> az devops profile show --engineer sonu-yadav</tspan>
+    </text>
+    <text x="0" y="26" fill="#64748B">{</text>
+    <text x="20" y="48">
+      <tspan fill="#7DD3FC">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"Senior Azure DevOps &amp; Cloud Platform Engineer"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="20" y="70">
+      <tspan fill="#7DD3FC">"experience"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FDE68A">"4+ Years Production Azure Infrastructure &amp; Automation"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="20" y="92">
+      <tspan fill="#7DD3FC">"core_focus"</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#C4B5FD">"AKS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"Terraform"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"Azure Pipelines"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"ArgoCD"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#C4B5FD">"DevSecOps"</tspan><tspan fill="#64748B">],</tspan>
+    </text>
+    <text x="20" y="114">
+      <tspan fill="#7DD3FC">"iac_registry"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"25+ Reusable Production Terraform Azure Modules"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+    <text x="20" y="136">
+      <tspan fill="#7DD3FC">"location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#A7F3D0">"Gurgaon, India"</tspan>
+    </text>
+    <text x="0" y="158" fill="#64748B">}</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="690" y1="54" x2="690" y2="246" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4" />
+
+  <!-- Right Pane: Live-Style AKS & Terraform Output -->
+  <g transform="translate(716, 68)" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">
+    <text x="0" y="0">
+      <tspan fill="#22C55E" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="700"> ~/aks</tspan>
+      <tspan fill="#E2E8F0"> kubectl get nodes -l env=prod</tspan>
+    </text>
+    <text x="0" y="26" fill="#64748B">NAME                    STATUS   ROLES    UPTIME</text>
+    <text x="0" y="48" fill="#E2E8F0">aks-prod-ci-pool-01     <tspan fill="#4ADE80" font-weight="700">Ready</tspan>    agent    99.99%</text>
+    <text x="0" y="70" fill="#E2E8F0">aks-prod-ci-pool-02     <tspan fill="#4ADE80" font-weight="700">Ready</tspan>    agent    99.99%</text>
+
+    <text x="0" y="106">
+      <tspan fill="#22C55E" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="700"> ~/iac</tspan>
+      <tspan fill="#E2E8F0"> terraform validate &amp;&amp; trivy fs .</tspan>
+    </text>
+    <text x="0" y="132" fill="#4ADE80">✓ Success! Configuration is valid across 25+ modules.</text>
+    <text x="0" y="154" fill="#38BDF8">✓ Trivy Scan: 0 Critical, 0 High vulnerabilities.</text>
+
+    <text x="0" y="180">
+      <tspan fill="#22C55E" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="700"> ~/azure</tspan>
+      <tspan fill="#94A3B8"> _</tspan>
+    </text>
+    <rect x="76" y="168" width="9" height="15" fill="#38BDF8" class="blink" />
+  </g>
+</svg>
