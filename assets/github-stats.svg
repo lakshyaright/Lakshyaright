@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 195" width="560" height="195">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F1E" />
+      <stop offset="100%" stop-color="#0C172B" />
+    </linearGradient>
+    <linearGradient id="barHcl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B42BC" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="barTs" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="560" height="195" rx="8" fill="url(#stBg)" stroke="#1E3A5F" stroke-width="1.2" />
+
+  <!-- Header -->
+  <text x="24" y="34" fill="#38BDF8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="700">GitHub &amp; IaC Footprint</text>
+  <text x="536" y="34" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" text-anchor="end">@lakshyaright</text>
+  <line x1="24" y1="46" x2="536" y2="46" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Stat Row -->
+  <g transform="translate(24, 68)" font-family="'Segoe UI', -apple-system, sans-serif">
+    <text x="0" y="0" fill="#94A3B8" font-size="11.5" font-weight="600">PUBLIC REPOSITORIES</text>
+    <text x="0" y="30" fill="#FFFFFF" font-size="26" font-weight="800">53</text>
+
+    <text x="172" y="0" fill="#94A3B8" font-size="11.5" font-weight="600">AZURE TF MODULES</text>
+    <text x="172" y="30" fill="#4ADE80" font-size="26" font-weight="800">35+</text>
+
+    <text x="348" y="0" fill="#94A3B8" font-size="11.5" font-weight="600">PRIMARY CLOUD</text>
+    <text x="348" y="30" fill="#38BDF8" font-size="24" font-weight="800">Microsoft Azure</text>
+  </g>
+
+  <!-- Language & IaC Breakdown Bar -->
+  <g transform="translate(24, 124)">
+    <text x="0" y="0" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Repository Stack Distribution</text>
+    <rect x="0" y="10" width="512" height="10" rx="5" fill="#1E293B" />
+    <rect x="0" y="10" width="398" height="10" rx="5" fill="url(#barHcl)" />
+    <rect x="394" y="10" width="66" height="10" fill="url(#barTs)" />
+    <rect x="460" y="10" width="52" height="10" rx="5" fill="#22C55E" />
+
+    <!-- Legend -->
+    <g transform="translate(0, 40)" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">
+      <circle cx="5" cy="-4" r="4" fill="#A855F7" />
+      <text x="15" y="0" fill="#E2E8F0">HCL / Terraform (78%)</text>
+
+      <circle cx="195" cy="-4" r="4" fill="#38BDF8" />
+      <text x="205" y="0" fill="#E2E8F0">TypeScript (12%)</text>
+
+      <circle cx="350" cy="-4" r="4" fill="#22C55E" />
+      <text x="360" y="0" fill="#E2E8F0">YAML / Bash / Docker (10%)</text>
+    </g>
+  </g>
+</svg>
